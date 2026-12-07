@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "sections": [
+    {
+      "id": "232c1ad1-7661-4064-9131-e9fdee379b37-1",
+      "title": "Origins",
+      "blocks": [
+        {
+          "id": "232c1ad1-7661-4064-9131-e9fdee379b37-2",
+          "kind": "markdown",
+          "source": "\n> Heavy spoilers for the original Ben 10 continuity ahead!\n\nBen Tennyson is the main character of the Ben 10 franchise.\n\nBenjamin Kirby Tennyson was an ordinary 10-year-old boy until stumbling upon an alien device called the Omnitrix on the first night of a summer vacation with his [Grandpa](grandpa-max) and [Cousin](gwen). This device allowed him to transform into one of many alien species. Over the course of that summer Ben would use his aliens' natural abilities to fight of evil, becoming an intergalactic hero in the process.\n\nA year later, Ben would take off the Omnitrix and would live a normal life until he was 15. Ben would decide to become a hero again (using a newly-recalibrated Omnitrix) when his Grandpa would go missing investigating an alien invasion lead by a species called the Highbreed. Ben would reunite with Gwen and team up with his old nemesis, [Kevin](kevin) to help find Max and put a stop to the invasion.\n"
+        }
+      ],
+      "sections": [],
+      "updatedAt": "2026-12-07T22:10:19.547Z",
+      "editedBy": {
+        "id": 163703507,
+        "login": "bensgotapen"
+      }
+    },
+    {
+      "id": "232c1ad1-7661-4064-9131-e9fdee379b37-3",
+      "title": "During the Invasion",
+      "blocks": [
+        {
+          "id": "232c1ad1-7661-4064-9131-e9fdee379b37-4",
+          "builds": [
+            "beta-20100104",
+            "beta-20100104-fixed",
+            "beta-20100119",
+            "beta-20100119-fixed",
+            "beta-20100207",
+            "beta-20100207-fixed",
+            "beta-20100307",
+            "beta-20100307-fixed",
+            "beta-20100322",
+            "beta-20100322-fixed",
+            "beta-20100413",
+            "beta-20100413-fixed",
+            "beta-20100502",
+            "beta-20100502-fixed",
+            "beta-20100524",
+            "beta-20100524-fixed",
+            "beta-20100604",
+            "beta-20100604-fixed",
+            "beta-20100616",
+            "beta-20100616-fixed",
+            "beta-20100711",
+            "beta-20100711-fixed",
+            "beta-20100728",
+            "beta-20100728-fixed",
+            "beta-20100909",
+            "beta-20100909-fixed",
+            "beta-20101003",
+            "beta-20101003-fixed",
+            "beta-20101011",
+            "beta-20101011-fixed",
+            "beta-20101028",
+            "beta-20101028-fixed",
+            "beta-20101123",
+            "beta-20101123-fixed",
+            "retrobution"
+          ],
+          "kind": "markdown",
+          "source": "\n## The Future\n\nUpon the character's arrival in the future, Ben (along with [Numbuh 5](numbuh-5) of the Kids Next Door) are the first to tell the player about the Invasion. After helping the character fight some Fusion Spawns and a [Cyberus](../monsters/cyberus-2675), Ben and Numbuh 5 would run off to help other civillians. It is unknown if Ben made it out of the fall of [Tech Square](..areas/tech-square-the-future)."
+        }
+      ],
+      "sections": [],
+      "updatedAt": "2026-12-07T22:10:19.547Z",
+      "editedBy": {
+        "id": 163703507,
+        "login": "bensgotapen"
+      }
+    }
+  ],
+  "editedBy": {
+    "id": 163703507,
+    "login": "bensgotapen"
+  },
+  "contributors": [
+    {
+      "id": 163703507,
+      "login": "bensgotapen"
+    }
+  ]
+}
