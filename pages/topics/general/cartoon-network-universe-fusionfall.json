@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "sections": [
+    {
+      "id": "4e6f84b5-e274-419c-93a7-770349c12eb5-1",
+      "title": "Overview",
+      "blocks": [
+        {
+          "id": "4e6f84b5-e274-419c-93a7-770349c12eb5-2",
+          "kind": "markdown",
+          "source": "\n*Cartoon Network Universe: FusionFall* is the MMORPG game this Wiki is concerned with. Officially released in early 2009 after a short Closed and Open Beta period in late 2008, the game contains many well-recognized Cartoon Network characters the player can interact with.\n"
+        }
+      ],
+      "sections": [],
+      "updatedAt": "2026-12-13T17:20:47.280Z",
+      "editedBy": {
+        "id": 30576665,
+        "login": "FinnHornhoover"
+      }
+    },
+    {
+      "id": "4e6f84b5-e274-419c-93a7-770349c12eb5-3",
+      "title": "History",
+      "blocks": [
+        {
+          "id": "4e6f84b5-e274-419c-93a7-770349c12eb5-4",
+          "kind": "image",
+          "image": {
+            "kind": "upload",
+            "key": "49e0bfbbcda7380363b913c551f54f06aa5791943545f11568d409ae4c4bc6d5.png"
+          },
+          "alt": "Game History Chart by The Aegean, 2021",
+          "caption": "Game History Chart by The Aegean, up until 2021."
+        }
+      ],
+      "sections": [],
+      "updatedAt": "2026-12-13T17:20:47.280Z",
+      "editedBy": {
+        "id": 30576665,
+        "login": "FinnHornhoover"
+      }
+    }
+  ],
+  "updatedAt": "2026-12-13T17:20:47.280Z",
+  "editedBy": {
+    "id": 30576665,
+    "login": "FinnHornhoover"
+  },
+  "contributors": [
+    {
+      "id": 30576665,
+      "login": "FinnHornhoover"
+    }
+  ],
+  "page": {
+    "type": "topics",
+    "route": "cartoon-network-universe-fusionfall",
+    "title": "Cartoon Network Universe: FusionFall",
+    "availability": "all-builds",
+    "matchedBuilds": [],
+    "wikiImages": {}
+  }
+}
