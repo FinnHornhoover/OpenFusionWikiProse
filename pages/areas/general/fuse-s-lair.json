@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "sections": [
+    {
+      "id": "a723f498-39b5-4469-ad92-459d23e374fa-1",
+      "title": "Gallery",
+      "blocks": [],
+      "sections": [
+        {
+          "id": "a723f498-39b5-4469-ad92-459d23e374fa-2",
+          "title": "Concept Art",
+          "blocks": [
+            {
+              "id": "a723f498-39b5-4469-ad92-459d23e374fa-3",
+              "kind": "image",
+              "image": {
+                "kind": "upload",
+                "key": "3fb3fc3ae90f8db0ac5a7160d1e3e4c5a758f851ce242c2d17d1eaa970d25777.jpg"
+              },
+              "alt": "Area Concept Art"
+            }
+          ],
+          "sections": [],
+          "updatedAt": "2026-12-15T03:48:57.910Z",
+          "editedBy": {
+            "id": 163703507,
+            "login": "bensgotapen"
+          }
+        }
+      ],
+      "updatedAt": "2026-12-15T03:48:57.910Z",
+      "editedBy": {
+        "id": 163703507,
+        "login": "bensgotapen"
+      }
+    }
+  ],
+  "updatedAt": "2026-12-15T03:48:57.910Z",
+  "editedBy": {
+    "id": 163703507,
+    "login": "bensgotapen"
+  },
+  "contributors": [
+    {
+      "id": 163703507,
+      "login": "bensgotapen"
+    }
+  ]
+}
