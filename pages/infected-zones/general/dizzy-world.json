@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "sections": [
+    {
+      "id": "541a72e8-235a-471a-b367-b08e72102736-1",
+      "title": "Gallery",
+      "blocks": [],
+      "sections": [
+        {
+          "id": "541a72e8-235a-471a-b367-b08e72102736-2",
+          "title": "Concept Art",
+          "blocks": [
+            {
+              "id": "541a72e8-235a-471a-b367-b08e72102736-3",
+              "kind": "image",
+              "image": {
+                "kind": "upload",
+                "key": "2039d260d0fe5b93537960116c47d6585e333948bd372f055c3c008522fe867f.jpg"
+              },
+              "alt": "FERIIS HWEEL"
+            }
+          ],
+          "sections": [],
+          "updatedAt": "2026-12-15T04:49:14.913Z",
+          "editedBy": {
+            "id": 163703507,
+            "login": "bensgotapen"
+          }
+        }
+      ],
+      "updatedAt": "2026-12-15T04:49:14.913Z",
+      "editedBy": {
+        "id": 163703507,
+        "login": "bensgotapen"
+      }
+    }
+  ],
+  "updatedAt": "2026-12-15T04:49:14.913Z",
+  "editedBy": {
+    "id": 163703507,
+    "login": "bensgotapen"
+  },
+  "contributors": [
+    {
+      "id": 163703507,
+      "login": "bensgotapen"
+    }
+  ]
+}
