@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "sections": [
+    {
+      "id": "a70ba889-4095-48fd-a68c-c6354016e5c2-1",
+      "title": "Origin",
+      "blocks": [
+        {
+          "id": "a70ba889-4095-48fd-a68c-c6354016e5c2-2",
+          "kind": "image",
+          "image": {
+            "kind": "upload",
+            "key": "eeb2c1ba97e28cd420d1fff3c38808fe5f659ec18520f3b9c07e9a4b70f05672.png"
+          },
+          "alt": "The Bio-Plasma Cannon, from Ben 10 Classic"
+        },
+        {
+          "id": "a70ba889-4095-48fd-a68c-c6354016e5c2-3",
+          "kind": "markdown",
+          "source": "\nThe Bio-Plasma Cannon is based on a weapon from \"Ben 10 Classic\". In the show, the cannon is found and used by [Max Tennyson](../npcs/grandpa-max) inside the Plumber Base at Mount Rushmore and first appears in the episode \"Secrets\"."
+        }
+      ],
+      "sections": [],
+      "updatedAt": "2026-12-18T06:03:25.675Z",
+      "editedBy": {
+        "id": 163703507,
+        "login": "bensgotapen"
+      }
+    }
+  ],
+  "updatedAt": "2026-12-18T06:03:25.675Z",
+  "editedBy": {
+    "id": 163703507,
+    "login": "bensgotapen"
+  },
+  "contributors": [
+    {
+      "id": 163703507,
+      "login": "bensgotapen"
+    }
+  ]
+}
