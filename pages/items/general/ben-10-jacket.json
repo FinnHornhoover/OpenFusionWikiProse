@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "sections": [
+    {
+      "id": "e97eed0b-5c67-44c4-ab12-e0b528b5bd0d-1",
+      "title": "Origin",
+      "blocks": [
+        {
+          "id": "e97eed0b-5c67-44c4-ab12-e0b528b5bd0d-2",
+          "kind": "image",
+          "image": {
+            "kind": "upload",
+            "key": "bca6e0bfe9a8f32a84b164acb6978cf1be09820ba107b9bbe151a1e30abccb3f.png"
+          },
+          "alt": "The Ben 10 Jacket, as seen in \"Ben 10: Alien Force\" and \"Ben 10: Ultimate Alien\""
+        },
+        {
+          "id": "e97eed0b-5c67-44c4-ab12-e0b528b5bd0d-3",
+          "kind": "markdown",
+          "source": "The Ben 10 Jacket is inspired by the jacket worn by [Ben Tennyson](../npcs/ben) in \"Ben 10: Alien Force\" and \"Ben 10: Ultimate Alien\"."
+        }
+      ],
+      "sections": [],
+      "updatedAt": "2026-12-18T06:10:51.354Z",
+      "editedBy": {
+        "id": 163703507,
+        "login": "bensgotapen"
+      }
+    }
+  ],
+  "updatedAt": "2026-12-18T06:10:51.354Z",
+  "editedBy": {
+    "id": 163703507,
+    "login": "bensgotapen"
+  },
+  "contributors": [
+    {
+      "id": 163703507,
+      "login": "bensgotapen"
+    }
+  ]
+}
